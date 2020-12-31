@@ -5,6 +5,6 @@ This wiki details all the steps taken to develop the magic mirror software and t
 
 ## Contents
 
-1. ### Start a Raspberry Pi Virtual Machine
+1. ### [Start a Raspberry Pi Virtual Machine](https://github.com/adm020/saltcoats-dash/wiki/Creating-a-Raspberry-Pi-virtual-machine-on-a-Windows-10-Laptop)
 
 2. ### Installing Magic Mirror
