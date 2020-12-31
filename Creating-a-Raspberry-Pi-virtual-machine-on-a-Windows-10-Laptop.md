@@ -29,6 +29,10 @@ Memory Size: 1024mb (1gb)
 ### Troubleshooting
 **The OS won't install** Check that virtualisation is enabled on the host computer BIOS following these steps https://techsupportwhale.com/not-in-a-hypervisor-partition/
 
+
+### What it should look like
+
+
 _Updated by Ally McAlpine 31/12/2020 14:05_
 
 
