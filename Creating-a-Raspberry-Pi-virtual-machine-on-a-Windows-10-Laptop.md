@@ -27,7 +27,7 @@ Memory Size: 1024mb (1gb)
 4. You may need to reset the machine from the 'Machine' menu
 
 ### Troubleshooting
-**The OS won't install** Check that virtualisation is enabled on the host computer BIOS following these steps https://techsupportwhale.com/not-in-a-hypervisor-partition/
+**The OS won't install on the virtual machine** Check that virtualisation is enabled on the host computer BIOS following these steps https://techsupportwhale.com/not-in-a-hypervisor-partition/
 
 
 ### What it should look like
