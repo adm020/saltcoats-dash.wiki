@@ -12,7 +12,7 @@ Welcome to the saltcoats-dash wiki!
 In the Manager select 'New' and create your virtual machine (VM) with the following settings
 1. Give it a name like 'Raspbian'
 2. Select Linux which is the code the Operating System is written in
-3. Select the OS as Debian 32 bit which is the environment that the Raspbian OS will operate
+3. Select the OS as Ubuntu 32 bit which is the environment that the Raspbian OS will operate
 4. You will need to give the VM so working memory. 
 Memory Size: 1024mb (1gb)
 5. You will need to create a virtual hard disk for it to save files. Use the following settings
@@ -26,7 +26,10 @@ Memory Size: 1024mb (1gb)
 3. Either when prompted navigate to the folder where the .iso file or use the menu selection 'Devices > Optical Drives > Choose Disk Image' then navigate to the .iso file and click open
 4. You may need to reset the machine from the 'Machine' menu
 
+### Troubleshooting
+**The OS won't install** Check that virtualisation is enabled on the host computer BIOS following these steps https://techsupportwhale.com/not-in-a-hypervisor-partition/
 
+_Updated by Ally McAlpine 31/12/2020 14:05_
 
 
 
