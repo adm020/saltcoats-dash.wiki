@@ -6,3 +6,5 @@ This wiki details all the steps taken to develop the magic mirror software and t
 ## Contents
 
 1. ### Start a Raspberry Pi Virtual Machine
+
+2. ### Installing Magic Mirror
